@@ -39,4 +39,4 @@ npm run build    # gera dist/
 
 ## Deploy (Vercel)
 
-Importar o repositório, framework **Astro**, sem configuração extra. Variável opcional `SITE_URL` = endereço do site da clínica (vai como link no PDF; padrão `https://belezabrasileirafsa.com.br`).
+Importar o repositório, framework **Astro**, sem configuração extra. Variável opcional `SITE_URL` = endereço do site da clínica (vai como link no PDF; padrão `https://belezabrasileirafsa.vercel.app`; troque quando o domínio próprio for conectado).
