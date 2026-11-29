@@ -9,7 +9,7 @@ App da recepção da clínica **Beleza Brasileira** (Feira de Santana-BA) para g
 
 ## Como usar (recepção)
 
-1. Abra o endereço do app uma vez com internet e instale:
+1. Abra **https://orcamentobelezabrasileira.vercel.app** uma vez com internet e instale:
    - **Android (Chrome):** menu ⋮ → "Instalar app".
    - **iPhone (Safari):** Compartilhar → "Adicionar à Tela de Início".
    - **Computador (Chrome/Edge):** ícone de instalar na barra de endereço.
